@@ -252,6 +252,72 @@ tfoot td{font-weight:700}
 <div class="box"><b>Désorbitation</b><span class="note">périgée à 350 km, rentrée en quelques mois</span></div>
 </div>
 <p class="note">Pour se retrouver à 30 km, le porteur largue d'abord la cible avec environ 0,1 m/s : elle dérive de 1,7 km par orbite et atteint 30 km en 1,2 jour. Gaz froid : environ 65 à 70 m/s et 0,6 kg pour un drone de 6 kg ; jet froid, sans signature thermique notable, mais le drone reste suivi par la surveillance de l'espace.</p>
+<style>
+.dz{display:grid;gap:22px;border-top:1px solid var(--line);padding-top:28px}
+.dz .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+.dz svg{width:100%;height:auto;display:block;color:var(--ink)}
+.dz .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dz .pts div{background:var(--pan);border-radius:12px;padding:16px;display:grid;gap:6px;align-content:start}
+@media(max-width:860px){.dz .grid,.dz .pts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="dz">
+<p class="k" style="color:var(--acc2)">Design · RÉMORA LEO</p>
+<h2>Un 1U × 6U au butane, quatre tuyères inclinées et une caméra latérale</h2>
+<p class="lead">Dimensionnement préliminaire du MVP 1 : 76 m/s de Δv, 0,94 kg de butane, 6,3 kg au lancement (7,4 kg avec 20 % de marge sur le sec). Ordres de grandeur à confirmer avec le fournisseur de propulsion.</p>
+<div class="grid">
+<svg viewBox="0 0 640 330" role="img" aria-label="Schéma du drone RÉMORA LEO : vue de côté avec caméra latérale près de l'avant, réservoir de butane, avionique et module de quatre tuyères inclinées à l'arrière ; vue de la face arrière avec les quatre tuyères aux coins">
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="70" y="90" width="430" height="60"/>
+<rect x="110" y="96" width="120" height="48" stroke-dasharray="4 3"/>
+<rect x="240" y="96" width="150" height="48" stroke-dasharray="4 3"/>
+<rect x="400" y="96" width="90" height="48" stroke-dasharray="4 3"/>
+</g>
+<rect x="80" y="150" width="28" height="10" fill="var(--acc)"/>
+<path d="M94 160 L60 215 M94 160 L128 215" stroke="var(--acc)" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+<g stroke="#77C4E8" stroke-width="2" fill="none"><path d="M500 98 L560 76"/><path d="M500 142 L560 164"/></g>
+<g fill="currentColor" font-family="IBM Plex Mono,monospace" font-size="12">
+<text x="170" y="124" text-anchor="middle">avionique</text><text x="170" y="138" text-anchor="middle">batterie 150 Wh</text>
+<text x="315" y="124" text-anchor="middle">réservoir butane</text><text x="315" y="138" text-anchor="middle">≈ 1,9 L · 2–5 bar</text>
+<text x="445" y="124" text-anchor="middle">tête</text><text x="445" y="138" text-anchor="middle">propulsion</text>
+<text x="40" y="236">caméra latérale → cible</text>
+<text x="565" y="72">15°</text><text x="565" y="176">15°</text>
+<text x="70" y="78">avant</text><text x="500" y="78" text-anchor="end">arrière</text>
+</g>
+<path d="M70 268H500M70 262V274M500 262V274" stroke="currentColor"/>
+<text x="285" y="290" text-anchor="middle" fill="currentColor" font-family="IBM Plex Mono,monospace" font-size="12">≈ 68 cm · section 10 × 10 cm</text>
+<g transform="translate(560 250)">
+<rect x="-40" y="-40" width="80" height="80" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<g fill="#77C4E8"><circle cx="-30" cy="-30" r="5"/><circle cx="30" cy="-30" r="5"/><circle cx="-30" cy="30" r="5"/><circle cx="30" cy="30" r="5"/></g>
+<g stroke="#77C4E8" stroke-width="1.5"><path d="M-30 -30l-14 -14M30 -30l14 -14M-30 30l-14 14M30 30l14 14"/></g>
+<text y="62" text-anchor="middle" fill="currentColor" font-family="IBM Plex Mono,monospace" font-size="11">face arrière</text>
+</g>
+</svg>
+<div class="scroll">
+<table>
+<thead><tr><th>Poste</th><th>Valeur</th></tr></thead>
+<tbody>
+<tr><td>Δv</td><td class="n">76 m/s</td></tr>
+<tr><td>Butane</td><td class="n">0,94 kg · Isp 50 s</td></tr>
+<tr><td>Réservoir</td><td class="n">≈ 1,9 L · ≈ 2U</td></tr>
+<tr><td>Tuyères</td><td class="n">4 × 10 mN · 15°</td></tr>
+<tr><td>Poussée axiale</td><td class="n">39 mN</td></tr>
+<tr><td>Poussée latérale (paire)</td><td class="n">3,7 mN · 0,6 mm/s²</td></tr>
+<tr><td>Désorbitation</td><td class="n">7 burns de 20 min</td></tr>
+<tr><td>Réchauffage butane</td><td class="n">≈ 30 W en burn</td></tr>
+<tr><td>Énergie</td><td class="n">150 Wh + cellules ≈ 9 W</td></tr>
+<tr><td>Masse</td><td class="n">6,3 kg · 7,4 kg avec marge</td></tr>
+<tr><td>Volume</td><td class="n">≈ 5,5U sur 6U</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="pts">
+<div><h3>Caméra latérale</h3><p>En proximité, l'axe du drone reste perpendiculaire à la ligne de visée : la poussée axiale part parallèlement à la cible, et la paire de tuyères côté cible écarte le drone.</p></div>
+<div><h3>Sécurité passive d'abord</h3><p>Approche à quelques mm/s sous 10 m, sur des trajectoires qui s'éloignent seules de la cible. L'évitement par poussée vise 2 cm/s d'écart en moins de 40 s.</p></div>
+<div><h3>Tête de propulsion du commerce</h3><p>Base : GomSpace NanoProp 20000, 4 tuyères de 10 mN sur 0,5U, avec un réservoir allongé à valider par le fournisseur.</p></div>
+<div><h3>Points ouverts</h3><p>Dépôt d'hydrocarbure sur la cible à 3 m (option : petit circuit d'azote ou de krypton), réchauffage pendant les burns, masse au-dessus de l'objectif initial de 6 kg.</p></div>
+</div>
+</div>
 </div>
 </section>
 
