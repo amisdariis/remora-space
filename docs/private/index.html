@@ -311,6 +311,18 @@ tfoot td{font-weight:700}
 <div class="card"><h3>Séjour long</h3><p>Rester 24 h près de la cible, comme en GEO, demanderait une batterie d'environ 250 Wh ou plus de cellules : séjour limité à 3 à 6 orbites.</p></div>
 </div>
 <p class="note">Valeurs GEO relevées dans le simulateur (satellite de 15 kg, 10 mN) ; équivalents LEO par passage à l'échelle du mouvement relatif à 550 km.</p>
+<style>
+.sim{display:grid;gap:12px}
+.sim .frame{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.sim iframe{display:block;width:100%;height:1500px;border:0}
+@media(max-width:700px){.sim iframe{height:2600px}}
+</style>
+<div class="sim">
+<h3>Simulateur de trajectoires, en direct</h3>
+<p>Choisir « Basse (LEO) » et une altitude de 550 km pour retrouver les conditions de RÉMORA LEO. Les scénarios du simulateur portent sur un satellite de 15 kg à 10 mN : saisir 6,3 kg, 39 mN et 50 s pour le drone.</p>
+<div class="frame"><iframe src="https://airxygene.fr/remora/" title="Simulateur de rendez-vous en orbite basse ou géostationnaire" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin"></iframe></div>
+<p class="note"><a href="https://airxygene.fr/remora/" target="_blank" rel="noopener">Ouvrir le simulateur dans un nouvel onglet</a>, si le cadre ne s'affiche pas.</p>
+</div>
 </div>
 <style>
 @media(max-width:760px){.mp .pts{grid-template-columns:minmax(0,1fr)!important}}
