@@ -277,6 +277,43 @@ tfoot td{font-weight:700}
 </div>
 </div>
 <style>
+.mp{display:grid;gap:18px;border-top:1px solid var(--line);padding-top:28px}
+.mp .ptk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.mp .ptk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="mp">
+<p class="k" style="color:var(--acc2)">Profil de manœuvres · RÉMORA LEO</p>
+<h2>Phasage sur 3 orbites, sauts radiaux, puis ellipse de sécurité</h2>
+<p class="lead">En orbite basse, le mouvement relatif est 15 fois plus rapide qu'en GEO : une manœuvre toutes les 48 minutes, et 15 fois plus de Δv pour la même géométrie. Le profil retenu garde le Δv de proximité à environ 2,3 m/s nominaux, dans un budget de 9 m/s avec la réserve.</p>
+<div class="ptk">
+<div><strong>2,3 m/s</strong><span>de Δv de proximité nominal</span></div>
+<div><strong>≈ 9 h</strong><span>de l'éjection à la fin de l'inspection</span></div>
+<div><strong>48 min</strong><span>par saut radial, une demi-orbite</span></div>
+<div><strong>≈ 35 min</strong><span>d'éclipse par orbite</span></div>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Phase</th><th>Manœuvre</th><th>Principe</th><th>Δv</th><th>Durée</th></tr></thead>
+<tbody><tr><td class="n">1</td><td><b>Largage de la cible</b></td><td>Le porteur largue la cible à 0,1 m/s ; elle dérive de 1,7 km par orbite</td><td class="n">porteur</td><td class="n">≈ 1,2 j</td></tr><tr><td class="n">2</td><td><b>Phasage tangentiel, 30 km → 1 km</b></td><td>Deux poussées de 0,58 m/s espacées de 3 orbites ; aucune poussée radiale</td><td class="n">1,2 m/s</td><td class="n">≈ 4,8 h</td></tr><tr><td class="n">3</td><td><b>Sauts radiaux, 1 km → 100 m → 10 m → 3 m</b></td><td>Ellipses d'une demi-orbite qui reviennent sur le point visé ; passivement sûres</td><td class="n">0,6 m/s</td><td class="n">≈ 2,4 h</td></tr><tr><td class="n">4</td><td><b>Ellipse de sécurité et inspection</b></td><td>Tour de la cible avec écart radial et hors plan ; prises de vue de jour</td><td class="n">≈ 0,1 m/s</td><td class="n">3 à 6 orbites</td></tr><tr><td class="n">5</td><td><b>Écart et éloignement</b></td><td>Sortie de l'ellipse vers une dérive qui s'éloigne de la cible</td><td class="n">≈ 0,3 m/s</td><td class="n">1 orbite</td></tr><tr><td class="n">6</td><td><b>Désorbitation</b></td><td>Axe le long de la vitesse, 4 tuyères, à l'apogée</td><td class="n">60 m/s</td><td class="n">8 burns de 20 min</td></tr></tbody>
+</table>
+</div>
+<h3>Repris d'un simulateur de rendez-vous GEO, transposé en orbite basse</h3>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Manœuvre (50 km aller-retour)</th><th>Δv en GEO</th><th>Équivalent à 550 km</th><th>Pour RÉMORA LEO</th></tr></thead>
+<tbody><tr><td>Approche et départ en 48 h (poussée continue)</td><td class="n">0,37 m/s</td><td class="n">5,6 m/s sur 2 orbites</td><td>Possible</td></tr><tr><td>Approche et départ en 24 h</td><td class="n">0,75 m/s</td><td class="n">11 m/s sur 1 orbite</td><td>Hors budget</td></tr><tr><td>Approche et départ en 12 h</td><td class="n">3,46 m/s</td><td class="n">52 m/s en 48 min</td><td>Non</td></tr><tr><td>Sauts radiaux depuis 50 km</td><td class="n">3,65 m/s</td><td class="n">55 m/s</td><td>Non ; oui sous 1 km</td></tr><tr><td>Phasage tangentiel en 1 orbite</td><td class="n">0,77 m/s</td><td class="n">11,6 m/s (3,9 m/s sur 3 orbites)</td><td>Retenu, sur 3 orbites</td></tr><tr><td>Dérive lente, environ 50 jours</td><td class="n">1,5 cm/s</td><td class="n">1,5 cm/s, 50 jours</td><td>Trop long pour 18 h</td></tr></tbody>
+</table>
+</div>
+<div class="pts" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<div class="card"><h3>Autonomie de bord</h3><p>Une manœuvre toutes les 48 min : planification et contrôle sans le sol. À 6,1 mm/s², une poussée de 0,6 m/s dure environ 100 s.</p></div>
+<div class="card"><h3>Navigation dans l'éclipse</h3><p>La caméra visible est aveugle un tiers de l'orbite : navigation relative par GNSS différentiel avec la cible coopérative, caméra thermique pour les derniers mètres.</p></div>
+<div class="card"><h3>Traînée différentielle</h3><p>Environ 2·10⁻⁷ m/s² entre drone et cible, soit environ 2 cm/s par jour : négligeable en Δv, à estimer par la navigation.</p></div>
+<div class="card"><h3>Séjour long</h3><p>Rester 24 h près de la cible, comme en GEO, demanderait une batterie d'environ 250 Wh ou plus de cellules : séjour limité à 3 à 6 orbites.</p></div>
+</div>
+<p class="note">Valeurs GEO relevées dans le simulateur (satellite de 15 kg, 10 mN) ; équivalents LEO par passage à l'échelle du mouvement relatif à 550 km.</p>
+</div>
+<style>
+@media(max-width:760px){.mp .pts{grid-template-columns:minmax(0,1fr)!important}}
 .dz{display:grid;gap:22px;border-top:1px solid var(--line);padding-top:28px}
 .dz .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
 .dz svg{width:100%;height:auto;display:block;color:var(--ink)}
