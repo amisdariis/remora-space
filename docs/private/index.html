@@ -253,6 +253,30 @@ tfoot td{font-weight:700}
 </div>
 <p class="note">Pour se retrouver à 30 km, le porteur largue d'abord la cible avec environ 0,1 m/s : elle dérive de 1,7 km par orbite et atteint 30 km en 1,2 jour. Gaz froid : environ 65 à 70 m/s et 0,6 kg pour un drone de 6 kg ; jet froid, sans signature thermique notable, mais le drone reste suivi par la surveillance de l'espace.</p>
 <style>
+.ds{display:grid;gap:18px;border-top:1px solid var(--line);padding-top:28px}
+.dsw{background:var(--space);color:#F2F0E9;border-radius:16px;padding:clamp(18px,3vw,32px);display:grid;gap:22px}
+.dsw .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid #1b2a40;padding-bottom:14px}
+.dsw .top b{font:700 24px/1 "Space Grotesk",Arial,sans-serif;letter-spacing:.06em}
+.dsw .top span{font:12px var(--mono);color:#8296AA}
+.dsx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px}
+.dsg h3{font-size:13px;font-family:var(--mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#77C4E8;border-left:3px solid var(--acc);padding-left:8px;margin-bottom:8px}
+.dsg dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.dsg dt,.dsg dd{margin:0;padding:6px 0;border-bottom:1px solid #1b2a40;font-size:13px}
+.dsg dt{color:#b8c4d0;padding-right:10px}
+.dsg dd{font-family:var(--mono);color:#F2F0E9}
+@media(max-width:1000px){.dsx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.dsx{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ds">
+<p class="k" style="color:var(--acc2)">Datasheet · RÉMORA LEO</p>
+<h2>Performances du démonstrateur RÉMORA LEO</h2>
+<div class="dsw">
+<div class="top"><b>RÉMORA LEO</b><span>MVP 1 · rév. préliminaire · décembre 2026</span></div>
+<div class="dsx"><div class="dsg"><h3>Général</h3><dl><dt>Format</dt><dd>1U × 6U · ≈ 10 × 10 × 68 cm</dd><dt>Masse au lancement</dt><dd>6,3 kg (7,4 kg avec marge)</dd><dt>Masse sèche</dt><dd>5,35 kg</dd><dt>Orbite</dt><dd>LEO 500 à 550 km</dd><dt>Mission</dt><dd>aller simple · ≈ 18 h</dd><dt>Portée d'approche</dt><dd>30 km → 3 m</dd></dl></div><div class="dsg"><h3>Propulsion</h3><dl><dt>Ergol</dt><dd>butane liquéfié · 0,94 kg</dd><dt>Pression</dt><dd>2 à 5 bar</dd><dt>Tuyères</dt><dd>4 × 10 mN · inclinées 15°</dd><dt>Poussée axiale</dt><dd>38,6 mN</dd><dt>Poussée latérale</dt><dd>3,7 mN (paire)</dd><dt>Isp</dt><dd>50 s (48 s axiale)</dd><dt>Impulsion totale</dt><dd>461 N·s (445 N·s axiale)</dd><dt>Impulsion minimale</dt><dd>25 µN·s</dd><dt>Δv</dt><dd>76 m/s</dd><dt>Débit (4 tuyères)</dt><dd>0,082 g/s</dd><dt>Temps de poussée cumulé</dt><dd>≈ 3,2 h</dd></dl></div><div class="dsg"><h3>Manœuvrabilité</h3><dl><dt>Accélération axiale</dt><dd>6,1 mm/s²</dd><dt>Accélération latérale</dt><dd>0,58 mm/s²</dd><dt>Écart d'évitement</dt><dd>2 cm/s en < 40 s</dd><dt>Désorbitation</dt><dd>342 N·s · ≈ 2 h 30 de poussée · 8 burns de 20 min</dd><dt>Périgée final</dt><dd>≤ 350 km · rentrée < 1 an</dd></dl></div><div class="dsg"><h3>Énergie</h3><dl><dt>Batterie</dt><dd>Li-ion 150 Wh</dd><dt>Cellules</dt><dd>4 faces · ≈ 9 W moyens</dd><dt>Consommation de base</dt><dd>≈ 11 W</dd><dt>Pic en burn</dt><dd>≈ 43 W (dont 30 W de réchauffage)</dd><dt>En inspection</dt><dd>≈ 17 W</dd><dt>Besoin mission</dt><dd>≈ 300 Wh</dd></dl></div><div class="dsg"><h3>Navigation et pointage</h3><dl><dt>Position relative</dt><dd>300 m à 30 km · 1 m à 1 km · 5 cm < 10 m</dd><dt>Vitesse relative</dt><dd>2 mm/s < 10 m</dd><dt>Connaissance d'attitude</dt><dd>3 secondes d'arc (viseur)</dd><dt>Pointage ligne de visée</dt><dd>0,5°</dd><dt>Acquisition de la cible</dt><dd>< 30 min à 30 km</dd></dl></div><div class="dsg"><h3>Charge utile et liaison</h3><dl><dt>Imagerie</dt><dd>< 1 cm à 10 m · RGB, vidéo HD</dd><dt>Caméra</dt><dd>latérale, axe ⟂ ligne de visée</dd><dt>Liaison inter-satellite</dt><dd>bande S · 30 km · ≤ 125 kbit/s</dd><dt>Chiffrement</dt><dd>AES-256</dd><dt>Plage thermique propulsion</dt><dd>0 à 50 °C</dd></dl></div></div>
+<p style="font:12px var(--mono);color:#8296AA">Valeurs de dimensionnement préliminaire, à ±20 %. Isp, impulsion minimale et plage thermique issues de la fiche GomSpace NanoProp 20000 ; le reste est calculé. Non contractuel.</p>
+</div>
+</div>
+<style>
 .dz{display:grid;gap:22px;border-top:1px solid var(--line);padding-top:28px}
 .dz .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
 .dz svg{width:100%;height:auto;display:block;color:var(--ink)}
@@ -300,9 +324,9 @@ tfoot td{font-weight:700}
 <tr><td>Butane</td><td class="n">0,94 kg · Isp 50 s</td></tr>
 <tr><td>Réservoir</td><td class="n">≈ 1,9 L · ≈ 2U</td></tr>
 <tr><td>Tuyères</td><td class="n">4 × 10 mN · 15°</td></tr>
-<tr><td>Poussée axiale</td><td class="n">39 mN</td></tr>
+<tr><td>Poussée axiale</td><td class="n">38,6 mN</td></tr>
 <tr><td>Poussée latérale (paire)</td><td class="n">3,7 mN · 0,6 mm/s²</td></tr>
-<tr><td>Désorbitation</td><td class="n">7 burns de 20 min</td></tr>
+<tr><td>Désorbitation</td><td class="n">8 burns de 20 min</td></tr>
 <tr><td>Réchauffage butane</td><td class="n">≈ 30 W en burn</td></tr>
 <tr><td>Énergie</td><td class="n">150 Wh + cellules ≈ 9 W</td></tr>
 <tr><td>Masse</td><td class="n">6,3 kg · 7,4 kg avec marge</td></tr>
