@@ -1,6 +1,7 @@
-# Rémora Space — site
+# Rémora Space — sites
 
 - `site/index.html` : site public (Accueil, Le drone, Feuille de route, Vision et contact)
-- `site/img/` : visuels de direction artistique issus du kit de marque V1 (non contractuels)
+- `site/private/index.html` : espace investisseurs, confidentiel (produit et mission, MVP, business plan, risques)
+- `site/img/` : visuels de direction artistique issus du kit de marque V1 (non contractuels), partagés par les deux pages
 
-Page statique sans build : ouvrir le fichier dans un navigateur, ou servir le dossier `site/` avec GitHub Pages.
+Pages statiques sans build : ouvrir les fichiers dans un navigateur, ou servir le dossier `site/` avec GitHub Pages.
