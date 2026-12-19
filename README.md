@@ -1,8 +1,6 @@
-# Rémora Space — site public
+# Rémora Space — site
 
-Site vitrine de Rémora Space : charge utile de surveillance orbitale, drones d'inspection embarqués sur les satellites.
+- `site/index.html` : site public (Accueil, Le drone, Feuille de route, Vision et contact)
+- `site/img/` : visuels de direction artistique issus du kit de marque V1 (non contractuels)
 
-- `index.html` : page unique, navigation par onglets (Accueil, Le drone, Feuille de route, Vision et contact)
-- `img/` : visuels de direction artistique issus du kit de marque V1 (non contractuels)
-
-Aucune étape de build : ouvrir `index.html` dans un navigateur, ou activer GitHub Pages sur la branche `main`.
+Page statique sans build : ouvrir le fichier dans un navigateur, ou servir le dossier `site/` avec GitHub Pages.
