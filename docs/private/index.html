@@ -237,7 +237,7 @@ tfoot td{font-weight:700}
 .subnav{display:flex;gap:8px;flex-wrap:wrap;font:500 13px var(--mono)}
 .subnav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
 .subnav a[aria-current=page]{background:var(--space);color:#F2F0E9;border-color:var(--space)}
-.hub{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
 .hub a{display:grid;gap:8px;align-content:start;text-decoration:none;color:var(--ink);background:var(--pan);border-radius:14px;padding:20px;border-top:3px solid var(--acc)}
 .hub a span{font:12px var(--mono);color:var(--acc2)}
 .hub a:hover{background:color-mix(in srgb,var(--acc) 10%,var(--pan))}
@@ -246,14 +246,14 @@ tfoot td{font-weight:700}
 .spec td:first-child,.spec td:nth-child(2){font-family:var(--mono);font-size:12px;white-space:nowrap}
 .bud{display:grid;gap:14px;border-top:1px solid var(--line);padding-top:24px}
 .alert{border-left:3px solid var(--acc)}
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}@media(max-width:600px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.sk strong{display:block;font:700 26px/1.1 "Space Grotesk",Arial,sans-serif}.sk span{font:13px var(--mono);color:var(--mut)}@media(max-width:600px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media(max-width:900px){.hub{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.hub,.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" data-p="mvp">
 <div class="in">
-<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a></div>
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
 <h2>Deux MVP en aller simple, chacun vendable, avant le produit avec amarrage</h2>
 <p class="lead">Chaque étape lève une partie du risque, apporte un TRL 7 sur lequel se lève le tour suivant, et reste un produit en soi, avec un client défense et un débouché civil.</p>
 <div class="scroll">
@@ -267,7 +267,8 @@ tfoot td{font-weight:700}
 <a href="#mvp-spec"><span>01 · As-Specified</span><b>Spécifications L1 à L4</b><p>Mission, système, sous-systèmes, équipements, avec la traçabilité parent-enfant.</p></a>
 <a href="#mvp-conops"><span>02 · Opérations</span><b>ConOps et manœuvres</b><p>Phases, modes, profil de manœuvres et simulateur de trajectoires.</p></a>
 <a href="#mvp-design"><span>03 · As-Designed</span><b>Design et product tree</b><p>Description, justifications, performances, fournisseurs et choix du porteur.</p></a>
-<a href="#mvp-budgets"><span>04 · Budgets</span><b>Budgets mission</b><p>Masse, Δv et ergols, énergie, liaisons, données, pointage et coût.</p></a>
+<a href="#mvp-budgets"><span>04 · Budgets</span><b>Budgets mission</b><p>Masse, Δv et ergols, énergie, liaisons, données, pointage.</p></a>
+<a href="#mvp-couts"><span>05 · Coûts</span><b>Coûts et main-d'œuvre</b><p>Récurrent, non récurrent, effectifs par métier et par phase.</p></a>
 </div>
 <h3>RÉMORA LEO (MVP 1) : de 30 km à la désorbitation</h3>
 <div class="chain">
@@ -282,7 +283,7 @@ tfoot td{font-weight:700}
 </section>
 <section class="band" data-p="mvp-spec">
 <div class="in">
-<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a></div>
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
 <p class="k" style="color:var(--acc2)">Spécifications · RÉMORA LEO</p>
 <h2>De la mission aux équipements, 60 exigences tracées</h2>
 <p class="lead">Format EARS, identifiants <code>REQ-&lt;niveau&gt;-&lt;sous-système&gt;-&lt;NNN&gt;</code> du SEMP. Chaque exigence pointe vers son parent ; le niveau équipement (EQT) prolonge les trois niveaux du SEMP.</p>
@@ -298,7 +299,7 @@ tfoot td{font-weight:700}
 </section>
 <section class="band" data-p="mvp-conops">
 <div class="in">
-<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a></div>
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
 <p class="k" style="color:var(--acc2)">ConOps · RÉMORA LEO</p>
 <h2>Du déploiement à la rentrée : neuf phases, sept modes</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>Phase</th><th>Nom</th><th>Déroulement</th><th>Durée</th></tr></thead><tbody><tr><td>0</td><td>Lancement et mise en service</td><td>Vol partagé, déploiement du drone et de la cible, détumbling, tests des équipements, recalage GNSS.</td><td>Quelques jours</td></tr><tr><td>1</td><td>Écartement de la cible</td><td>Largage de la cible à environ 0,1 m/s ; dérive de 1,7 km par orbite jusqu'à 30 km.</td><td>≈ 1,2 j</td></tr><tr><td>2</td><td>Acquisition</td><td>Le drone acquiert la cible avec sa caméra de navigation et établit la liaison GNSS différentielle.</td><td>< 30 min</td></tr><tr><td>3</td><td>Phasage, 30 km → 1 km</td><td>Deux poussées tangentielles de 0,58 m/s espacées de 3 orbites.</td><td>≈ 4,8 h</td></tr><tr><td>4</td><td>Sauts radiaux, 1 km → 3 m</td><td>Ellipses d'une demi-orbite vers 100 m, 10 m puis 3 m ; points d'attente sûrs.</td><td>≈ 2,4 h</td></tr><tr><td>5</td><td>Ellipse de sécurité et inspection</td><td>Tour de la cible, imagerie de jour, caméra thermique dans l'éclipse ; relais des images vers la cible.</td><td>3 à 6 orbites</td></tr><tr><td>6</td><td>Éloignement</td><td>Sortie vers une dérive qui s'éloigne de la cible.</td><td>1 orbite</td></tr><tr><td>7</td><td>Désorbitation</td><td>8 tirs de 20 min à l'apogée ; périgée à 350 km au plus.</td><td>≈ 12 h</td></tr><tr><td>8</td><td>Passivation et fin de mission</td><td>Vidange du butane restant, arrêt des émissions ; la cible transmet les images au sol pendant plusieurs semaines.</td><td>—</td></tr></tbody></table></div>
@@ -367,7 +368,7 @@ tfoot td{font-weight:700}
 </section>
 <section class="band" data-p="mvp-design">
 <div class="in">
-<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a></div>
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
 <style>
 @media(max-width:760px){.mp .pts{grid-template-columns:minmax(0,1fr)!important}}
 .dz{display:grid;gap:22px;border-top:1px solid var(--line);padding-top:28px}
@@ -524,7 +525,7 @@ tfoot td{font-weight:700}
 </section>
 <section class="band" data-p="mvp-budgets">
 <div class="in">
-<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a></div>
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
 <p class="k" style="color:var(--acc2)">Budgets estimatifs · RÉMORA LEO</p>
 <h2>Masse et Δv tiennent ; l'énergie et les données imposent deux choix</h2>
 <p class="lead">Budgets de niveau PDR préliminaire, marges selon le SEMP : 20 % sur la masse sèche, 10 % sur le Δv, 80 % de décharge maximale pour la batterie.</p>
@@ -537,8 +538,27 @@ tfoot td{font-weight:700}
 <div class="card alert"><h3>Données : la cible sert de relais</h3><p>Le drone rentre dans l'atmosphère avec sa mémoire. Les images passent à 2 Mbit/s vers la cible pendant la proximité, puis la cible, qui reste en orbite des mois, les descend au sol en quelques semaines.</p></div></div>
 <div class="bud"><h3>Pointage de la ligne de visée à 3 m</h3><div class="scroll"><table class="stack"><thead><tr><th>Contributeur</th><th>Valeur</th><th>Erreur angulaire</th></tr></thead><tbody><tr><td>Connaissance d'attitude (viseur)</td><td>3 secondes d'arc</td><td>négligeable</td></tr><tr><td>Contrôle d'attitude</td><td>≈ 0,1°</td><td>0,1°</td></tr><tr><td>Navigation GNSS à 3 m (5 cm)</td><td>5 cm / 3 m</td><td>≈ 1°, hors exigence</td></tr><tr><td>Suivi de la cible dans l'image à 3 m</td><td>quelques pixels</td><td>< 0,1°</td></tr><tr><td><b>Total avec suivi dans l'image</b></td><td></td><td><b>≈ 0,2° pour 0,5° exigé</b></td></tr></tbody></table></div>
 <p class="note">À 3 m, l'erreur de 5 cm du GNSS vaut près de 1° : le pointage fin se fait en boucle sur l'image de la cible.</p></div>
-<div class="bud"><h3>Coût du MVP 1 (k€)</h3><div class="scroll"><table class="stack"><thead><tr><th>Poste</th><th>Coût</th></tr></thead><tbody><tr><td>Propulsion (tête et réservoir)</td><td>150 à 250</td></tr><tr><td>Contrôle d'attitude</td><td>100 à 150</td></tr><tr><td>Énergie (batterie, régulation, cellules)</td><td>60 à 100</td></tr><tr><td>Calculateur, liaison, GNSS, caméras</td><td>130 à 200</td></tr><tr><td>Structure, thermique, harnais</td><td>40 à 70</td></tr><tr><td><b>Matériel drone</b></td><td><b>0,5 à 0,8 M€</b></td></tr><tr><td>Cible 3U du commerce</td><td>150 à 300</td></tr><tr><td>Lancement (sans porteur : 6U + 3U)</td><td>450 à 750</td></tr><tr><td>Opérations, assurance, essais</td><td>100 à 200</td></tr><tr><td><b>Total hors équipe</b></td><td><b>1,2 à 2,0 M€</b></td></tr><tr><td>Équipe (8 à 10 personnes, 18 mois)</td><td>≈ 1,5 M€, financée par l'amorçage</td></tr></tbody></table></div></div>
+<div class="bud"><h3>Coût du MVP 1, synthèse (k€)</h3><p class="note">Détail récurrent, non récurrent et main-d'œuvre : <a href="#mvp-couts">page Coûts et main-d'œuvre</a>.</p><div class="scroll"><table class="stack"><thead><tr><th>Poste</th><th>Coût</th></tr></thead><tbody><tr><td>Propulsion (tête et réservoir)</td><td>150 à 250</td></tr><tr><td>Contrôle d'attitude</td><td>100 à 150</td></tr><tr><td>Énergie (batterie, régulation, cellules)</td><td>60 à 100</td></tr><tr><td>Calculateur, liaison, GNSS, caméras</td><td>130 à 200</td></tr><tr><td>Structure, thermique, harnais</td><td>40 à 70</td></tr><tr><td><b>Matériel drone</b></td><td><b>0,5 à 0,8 M€</b></td></tr><tr><td>Cible 3U du commerce</td><td>150 à 300</td></tr><tr><td>Lancement (sans porteur : 6U + 3U)</td><td>450 à 750</td></tr><tr><td>Opérations, assurance, essais</td><td>100 à 200</td></tr><tr><td><b>Total hors équipe</b></td><td><b>1,2 à 2,0 M€</b></td></tr><tr><td>Équipe (202 personnes-mois sur 20 mois)</td><td>≈ 2,0 M€, voir page Coûts</td></tr></tbody></table></div></div>
 <p class="note">Liaisons : affaiblissement en espace libre, 3 à 4 dB de pertes, température de bruit 500 K à bord et 200 K au sol. Coûts : estimations à consulter auprès des fournisseurs ; lancement au tarif 2027 de 7 500 $/kg et prix au U des intégrateurs.</p>
+</div>
+</section>
+<section class="band" data-p="mvp-couts">
+<div class="in">
+<div class="subnav" role="navigation" aria-label="Pages du MVP 1"><a href="#mvp">Vue d'ensemble</a><a href="#mvp-spec">Spécifications L1 à L4</a><a href="#mvp-conops">ConOps et manœuvres</a><a href="#mvp-design">Design et product tree</a><a href="#mvp-budgets">Budgets mission</a><a href="#mvp-couts">Coûts et main-d'œuvre</a></div>
+<p class="k" style="color:var(--acc2)">Coûts · RÉMORA LEO</p>
+<h2>Le MVP 1 complet coûte 3,8 à 5,1 M€, dont 40 à 50 % de main-d'œuvre</h2>
+<p class="lead">Découpage en coûts récurrents (ce que coûte une mission de plus), non récurrents (développement, payé une fois) et main-d'œuvre, de la PDR de juin 2027 à la fin des opérations début 2029. Taux de 120 k€ chargés par personne et par an, comme dans le business plan.</p>
+<div class="sk"><div><strong>1,2–2,0 M€</strong><span>récurrent par mission</span></div><div><strong>0,6–1,0 M€</strong><span>non récurrent hors main-d'œuvre</span></div><div><strong>202</strong><span>personnes-mois sur 20 mois</span></div><div><strong>11,4</strong><span>équivalents temps plein au pic</span></div></div>
+<div class="bud"><h3>Coûts récurrents (k€)</h3><div class="scroll"><table class="stack"><thead><tr><th>Poste</th><th>Contenu</th><th>Coût</th></tr></thead><tbody><tr><td>Drone de vol : matériel</td><td>propulsion, attitude, énergie, avionique, caméras, structure</td><td>500 à 800</td></tr><tr><td>Drone de vol : intégration et recette</td><td>2 personnes, 4 mois</td><td>70 à 90</td></tr><tr><td>Cible 3U</td><td>plateforme du commerce, GNSS, liaison S, marqueurs</td><td>150 à 300</td></tr><tr><td>Lancement</td><td>sans porteur : un 6U et un 3U en vol partagé</td><td>450 à 750</td></tr><tr><td>Opérations de la mission</td><td>3 mois, stations au sol à la passe</td><td>50 à 100</td></tr><tr><td><b>Total récurrent par mission</b></td><td></td><td><b>1 220 à 2 040</b></td></tr></tbody></table></div></div>
+<div class="bud"><h3>Coûts non récurrents (k€)</h3><div class="scroll"><table class="stack"><thead><tr><th>Poste</th><th>Contenu</th><th>Coût</th></tr></thead><tbody><tr><td>Modèle d'ingénierie du drone</td><td>équipements en version ingénierie, à 30 à 40 % du prix de vol</td><td>150 à 250</td></tr><tr><td>Adaptation de la propulsion</td><td>réservoir allongé, tuyères inclinées, essais chez le fournisseur</td><td>100 à 200</td></tr><tr><td>Banc de navigation en boucle</td><td>simulateur GNSS, stimulateur optique, maquette de la cible</td><td>100 à 150</td></tr><tr><td>Essais d'environnement</td><td>vibrations, vide thermique, compatibilité électromagnétique</td><td>80 à 150</td></tr><tr><td>Moyens sol d'intégration</td><td>outillage mécanique, bancs électriques</td><td>50 à 80</td></tr><tr><td>Segment sol</td><td>logiciel de contrôle, contrats de stations</td><td>50 à 100</td></tr><tr><td>Licences et outils</td><td>analyse de mission, simulation, gestion des exigences</td><td>30 à 50</td></tr><tr><td>Autorisation d'exploitation</td><td>dossier au titre de la loi sur les opérations spatiales, conseil</td><td>20 à 40</td></tr><tr><td><b>Total non récurrent hors main-d'œuvre</b></td><td></td><td><b>580 à 1 020</b></td></tr></tbody></table></div></div>
+<div class="bud"><h3>Main-d'œuvre par métier</h3><div class="scroll"><table class="stack"><thead><tr><th>Métier</th><th>ETP au pic</th><th>Personnes-mois</th><th>Rôle</th></tr></thead><tbody><tr><td>Direction de programme</td><td>1,0</td><td>20</td><td>Planning, budget, fournisseurs</td></tr><tr><td>Ingénierie système et analyse de mission</td><td>1,5</td><td>28</td><td>Exigences, budgets, revues</td></tr><tr><td>Navigation relative et guidage</td><td>2,0</td><td>36</td><td>Filtre GNSS, vision, trajectoires sûres</td></tr><tr><td>Logiciel de vol et FDIR</td><td>2,0</td><td>36</td><td>Autonomie, modes, sécurité</td></tr><tr><td>Avionique et électrique</td><td>1,0</td><td>18</td><td>Énergie, harnais, calculateur</td></tr><tr><td>Propulsion</td><td>0,7</td><td>12</td><td>Suivi fournisseur, réservoir, essais</td></tr><tr><td>Mécanique et thermique</td><td>1,0</td><td>16</td><td>Structure, réchauffage, analyses</td></tr><tr><td>Intégration et essais</td><td>1,0</td><td>14</td><td>Modèles d'ingénierie et de vol</td></tr><tr><td>Assurance produit</td><td>0,5</td><td>10</td><td>Qualité, non-conformités, revues</td></tr><tr><td>Opérations et segment sol</td><td>0,7</td><td>12</td><td>Préparation et conduite de la mission</td></tr><tr><td><b>Total</b></td><td><b>11,4 au pic</b></td><td><b>202</b></td><td></td></tr></tbody></table></div></div>
+<div class="bud"><h3>Main-d'œuvre par phase</h3><div class="scroll"><table class="stack"><thead><tr><th>Phase</th><th>Période</th><th>Durée</th><th>ETP</th><th>Personnes-mois</th></tr></thead><tbody><tr><td>PDR → CDR</td><td>juil. 2027 → déc. 2027</td><td>6 mois</td><td>8</td><td>48</td></tr><tr><td>Fabrication, intégration, essais</td><td>janv. 2028 → oct. 2028</td><td>10 mois</td><td>11,4</td><td>114</td></tr><tr><td>Lancement et opérations</td><td>nov. 2028 → févr. 2029</td><td>4 mois</td><td>10</td><td>40</td></tr><tr><td><b>Total</b></td><td></td><td><b>20 mois</b></td><td><b>≈ 10 en moyenne</b></td><td><b>202 personnes-mois</b></td></tr></tbody></table></div></div>
+<div class="bud"><h3>Coût complet</h3><div class="scroll"><table class="stack"><thead><tr><th>Poste</th><th>M€</th></tr></thead><tbody><tr><td>Non récurrent, hors main-d'œuvre</td><td>0,58 à 1,02</td></tr><tr><td>Main-d'œuvre, 202 personnes-mois à 120 k€ par an</td><td>2,02</td></tr><tr><td>Récurrent, une mission</td><td>1,22 à 2,04</td></tr><tr><td><b>Coût complet du MVP 1</b></td><td><b>3,8 à 5,1 M€</b></td></tr><tr><td>Crédit d'impôt recherche (30 % des dépenses de R&D éligibles)</td><td>≈ −0,5 à −0,7 M€</td></tr><tr><td><b>Coût net</b></td><td><b>≈ 3,1 à 4,6 M€</b></td></tr></tbody></table></div>
+<div class="two">
+<div class="card alert"><h3>Écart avec le plan de financement</h3><p>Le plan prévoyait 1,5 à 2 M€ pour le MVP 1, ce qui correspond au seul récurrent. Avec le non récurrent et l'équipe, l'amorçage de 3 M€ et environ 1 M€ d'aides couvrent le MVP 1 seulement dans le bas de la fourchette, sans le banc d'amarrage. Il faut viser une levée d'amorçage de 4 à 5 M€, ou réduire le périmètre.</p></div>
+<div class="card"><h3>Coût de série</h3><p>Le kit d'inspection LEO est vendu 0,6 M€ dans le business plan, avec 50 % de marge : son coût cible est de 0,3 M€. Le premier drone de vol coûte 0,5 à 0,8 M€ en matériel ; l'objectif de série suppose environ −50 % par achats groupés et intégration rodée.</p></div>
+</div></div>
+<p class="note">Estimations de niveau PDR préliminaire, à ±30 %. Prix des équipements et des essais à consulter ; lancement au tarif 2027 de 7 500 $/kg et prix au U des intégrateurs ; crédit d'impôt recherche à confirmer selon l'éligibilité des dépenses.</p>
 </div>
 </section>
 
@@ -731,7 +751,7 @@ const mx=Math.max(...bp.map(r=>Math.max(ca(r),r[5])));
 set('bars',bp.map(r=>{const c=ca(r);return `<div class="yr"><b>${r[0]}</b><div class="pair"><i class="ca" style="width:${c/mx*85}%"><span>${f(c)}</span></i><i class="ch" style="width:${r[5]/mx*85}%"><span>${f(r[5])}</span></i></div></div>`}).join(''));
 set('bpt',bp.map(r=>{const c=ca(r),e=c-r[5];return `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${f(r[4])} M€</td><td>${f(c)} M€</td><td>${e>=0?'+':''}${f(e)} M€</td><td>${r[6]}</td></tr>`}).join(''));
 
-const pages=['accueil','produit','mvp','mvp-spec','mvp-conops','mvp-design','mvp-budgets','business','risques'];
+const pages=['accueil','produit','mvp','mvp-spec','mvp-conops','mvp-design','mvp-budgets','mvp-couts','business','risques'];
 const show=()=>{let h=location.hash.slice(1);if(h==='marche'||h==='roadmap')h='business';const p=pages.includes(h)?h:'accueil';document.querySelectorAll('[data-p]').forEach(e=>{e.hidden=e.dataset.p!==p});const top=p.startsWith('mvp')?'mvp':p;document.querySelectorAll('#tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+top)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelectorAll('.subnav a').forEach(a=>{if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});window.scrollTo(0,0)};
 addEventListener('hashchange',show);show();
 }
